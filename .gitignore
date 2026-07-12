@@ -1,0 +1,20 @@
+## .NET Framework
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.userosscache
+*.sln.ide/
+.vs/
+
+## Build artifacts
+*.exe
+*.pdb
+*.dll
+*.exe.config
+*.xml
+*.manifest
+
+## Tooling
+.workbuddy/
